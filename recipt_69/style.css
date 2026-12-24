@@ -507,42 +507,37 @@ body {
 @media (min-width: 480px) {
   .transaction-table td {
     padding: 8px 16px;
+    font-size: 11px;
   }
 }
 
 @media (min-width: 640px) {
   .transaction-table td {
     padding: 8px 16px;
+    font-size: 13.5px;
   }
 }
 
 @media (min-width: 768px) {
   .transaction-table td {
     padding: 8px 16px;
+    font-size: 16px;
   }
 }
 
 .transaction-table .tx-lbl {
   color: #374151;
-  font-size: 14px;
-  font-weight: 400;
+  font-weight: 500;
   text-align: left;
   width: 50%;
 }
 
 .transaction-table .tx-val {
   color: #111827;
-  font-size: 12px;
-  font-weight: 400;
+  font-weight: 500;
   text-align: right;
   width: 50%;
   word-break: break-word;
-}
-
-@media (min-width: 640px) {
-  .transaction-table .tx-val {
-    font-size: 13px;
-  }
 }
 
 /* Ensure receiver's full name stays on a single line */
@@ -558,18 +553,48 @@ body {
 .transaction-table .total-lbl {
   color: #111827;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 11px;
+}
+
+@media (min-width: 480px) {
+  .transaction-table .total-lbl {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 640px) {
+  .transaction-table .total-lbl {
+    font-size: 13.5px;
+  }
+}
+
+@media (min-width: 768px) {
+  .transaction-table .total-lbl {
+    font-size: 16px;
+  }
 }
 
 .transaction-table .total-val {
   color: #111827;
   font-weight: 700;
-  font-size: 12px;
+  font-size: 11px;
+}
+
+@media (min-width: 480px) {
+  .transaction-table .total-val {
+    font-size: 12px;
+  }
 }
 
 @media (min-width: 640px) {
   .transaction-table .total-val {
-    font-size: 13px;
+    font-size: 13.5px;
+  }
+}
+
+@media (min-width: 768px) {
+  .transaction-table .total-val {
+    font-size: 16px;
   }
 }
 
